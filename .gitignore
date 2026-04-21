@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+db.sqlite3
+
+# Django
+staticfiles/
+media/
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Logs and local files
+*.log
+.env
+.DS_Store
+.idea/
+.vscode/
